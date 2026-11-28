@@ -1,0 +1,3197 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "%@ added": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ hinzugefügt"
+          }
+        }
+      }
+    },
+    "%@ added you to the group.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ hat dich zur Gruppe hinzugefügt."
+          }
+        }
+      }
+    },
+    "%@ added you. Accept to chat, or block.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ hat dich hinzugefügt. Nimm an, um zu chatten, oder blockiere."
+          }
+        }
+      }
+    },
+    "%@ left the group.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ hat die Gruppe verlassen."
+          }
+        }
+      }
+    },
+    "%@ wants to chat with you.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ möchte mit dir chatten."
+          }
+        }
+      }
+    },
+    "%lld": {},
+    "%lld Members": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld Mitglieder"
+          }
+        }
+      }
+    },
+    "%lld devices nearby": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld Geräte in der Nähe"
+          }
+        }
+      }
+    },
+    "%lld likes": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld Likes"
+          }
+        }
+      }
+    },
+    "%lld locked messages · Enter spoken key": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld gesperrte Nachrichten · Schlüssel eingeben"
+          }
+        }
+      }
+    },
+    "%lld members": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld Mitglieder"
+          }
+        }
+      }
+    },
+    "1 Day": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 Tag"
+          }
+        }
+      }
+    },
+    "1 Hour": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 Stunde"
+          }
+        }
+      }
+    },
+    "1 Week": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 Woche"
+          }
+        }
+      }
+    },
+    "1 device nearby": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 Gerät in der Nähe"
+          }
+        }
+      }
+    },
+    "1. Add friends in person": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1. Freunde persönlich hinzufügen"
+          }
+        }
+      }
+    },
+    "100 MB": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "100 MB"
+          }
+        }
+      }
+    },
+    "2. Everything is encrypted": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "2. Alles ist verschlüsselt"
+          }
+        }
+      }
+    },
+    "25 MB": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "25 MB"
+          }
+        }
+      }
+    },
+    "250 MB": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "250 MB"
+          }
+        }
+      }
+    },
+    "3. Phones pass it along": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "3. Handys reichen es weiter"
+          }
+        }
+      }
+    },
+    "4. Relays see nothing": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "4. Weiterleiter sehen nichts"
+          }
+        }
+      }
+    },
+    "5. Delivered, then deleted": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "5. Zugestellt, dann gelöscht"
+          }
+        }
+      }
+    },
+    "50 MB": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "50 MB"
+          }
+        }
+      }
+    },
+    "A backup contains your identity key, contacts, chats and posts, encrypted with a password you choose. Save it in Files or on your Mac. Without the password, no one can open it, not even us.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ein Backup enthält deinen Identitätsschlüssel, Kontakte, Chats und Beiträge, verschlüsselt mit einem Passwort deiner Wahl. Speichere es in „Dateien“ oder auf deinem Mac. Ohne das Passwort kann es niemand öffnen, auch wir nicht."
+          }
+        }
+      }
+    },
+    "A spoken key is a phrase you agree on out loud. Voce adds a second layer of encryption that only that phrase can open.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ein gesprochener Schlüssel ist ein Satz, den ihr mündlich vereinbart. Voce legt eine zweite Verschlüsselung darüber, die nur dieser Satz öffnet."
+          }
+        }
+      }
+    },
+    "About": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Info"
+          }
+        }
+      }
+    },
+    "Accept": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Annehmen"
+          }
+        }
+      }
+    },
+    "Add": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hinzufügen"
+          }
+        }
+      }
+    },
+    "Add Contact": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kontakt hinzufügen"
+          }
+        }
+      }
+    },
+    "Add Members": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mitglieder hinzufügen"
+          }
+        }
+      }
+    },
+    "Add Photo": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Foto hinzufügen"
+          }
+        }
+      }
+    },
+    "Add a friend by scanning their Voce code. You need to be together the first time.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Füge Freunde hinzu, indem du ihren Voce-Code scannst. Beim ersten Mal müsst ihr zusammen sein."
+          }
+        }
+      }
+    },
+    "Add a word": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wort hinzufügen"
+          }
+        }
+      }
+    },
+    "Add me on Voce": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Füg mich bei Voce hinzu"
+          }
+        }
+      }
+    },
+    "Add me on Voce. Open this link on your iPhone after installing Voce: %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Füg mich bei Voce hinzu. Öffne diesen Link auf deinem iPhone, nachdem du Voce installiert hast: %@"
+          }
+        }
+      }
+    },
+    "Adding someone in person is the most secure way. If you share a link, compare safety numbers later.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Persönlich hinzufügen ist am sichersten. Wenn du einen Link teilst, vergleicht später eure Sicherheitsnummern."
+          }
+        }
+      }
+    },
+    "Agree on a phrase out loud": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vereinbart einen Satz mündlich"
+          }
+        }
+      }
+    },
+    "Agree on a secret phrase out loud for a second layer of encryption.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vereinbart mündlich einen geheimen Satz für eine zweite Verschlüsselung."
+          }
+        }
+      }
+    },
+    "All Contacts": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alle Kontakte"
+          }
+        }
+      }
+    },
+    "All your contacts are already in this group.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alle deine Kontakte sind schon in dieser Gruppe."
+          }
+        }
+      }
+    },
+    "Allow camera access in Settings to scan a Voce code.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erlaube den Kamerazugriff in den Einstellungen, um einen Voce-Code zu scannen."
+          }
+        }
+      }
+    },
+    "Already in your contacts.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bereits in deinen Kontakten."
+          }
+        }
+      }
+    },
+    "Anonymous to others": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anonym für andere"
+          }
+        }
+      }
+    },
+    "At least %lld characters. Four or more words are best.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mindestens %lld Zeichen. Am besten vier oder mehr Wörter."
+          }
+        }
+      }
+    },
+    "At least %lld characters. If you forget it, the backup can't be restored.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mindestens %lld Zeichen. Wenn du es vergisst, kann das Backup nicht wiederhergestellt werden."
+          }
+        }
+      }
+    },
+    "Back": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zurück"
+          }
+        }
+      }
+    },
+    "Backup Password": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Backup-Passwort"
+          }
+        }
+      }
+    },
+    "Block": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Blockieren"
+          }
+        }
+      }
+    },
+    "Block %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ blockieren"
+          }
+        }
+      }
+    },
+    "Block this contact? You won't receive their messages or posts.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diesen Kontakt blockieren? Du erhältst dann keine Nachrichten oder Beiträge mehr von ihm."
+          }
+        }
+      }
+    },
+    "Block this person": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diese Person blockieren"
+          }
+        }
+      }
+    },
+    "Blocked": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Blockiert"
+          }
+        }
+      }
+    },
+    "Blocked Contacts": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Blockierte Kontakte"
+          }
+        }
+      }
+    },
+    "Blocked Words": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Blockierte Wörter"
+          }
+        }
+      }
+    },
+    "Calls themselves %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nennt sich selbst %@"
+          }
+        }
+      }
+    },
+    "Camera Access Needed": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kamerazugriff nötig"
+          }
+        }
+      }
+    },
+    "Cancel": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abbrechen"
+          }
+        }
+      }
+    },
+    "Cancel Reply": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Antwort abbrechen"
+          }
+        }
+      }
+    },
+    "Carried for others": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Für andere getragen"
+          }
+        }
+      }
+    },
+    "Carriers only see an anonymous mailbox number that changes every day. They can't tell who wrote the message or who it's for.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Weiterleiter sehen nur eine anonyme Postfachnummer, die sich täglich ändert. Sie wissen nicht, wer die Nachricht geschrieben hat oder für wen sie ist."
+          }
+        }
+      }
+    },
+    "Carry Messages for Others": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nachrichten für andere tragen"
+          }
+        }
+      }
+    },
+    "Carrying messages for others is turned off. You can change this in Settings.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das Tragen von Nachrichten für andere ist aus. Du kannst das in den Einstellungen ändern."
+          }
+        }
+      }
+    },
+    "Change Photo": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Foto ändern"
+          }
+        }
+      }
+    },
+    "Chat Info": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chat-Info"
+          }
+        }
+      }
+    },
+    "Chat over Bluetooth and Wi‑Fi at festivals, on planes, in the mountains or when the network is down.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chatte über Bluetooth und WLAN auf Festivals, im Flugzeug, in den Bergen oder wenn das Netz ausfällt."
+          }
+        }
+      }
+    },
+    "Chats": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chats"
+          }
+        }
+      }
+    },
+    "Choose Backup File": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Backup-Datei auswählen"
+          }
+        }
+      }
+    },
+    "Clear History": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verlauf löschen"
+          }
+        }
+      }
+    },
+    "Clear Verification": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verifizierung entfernen"
+          }
+        }
+      }
+    },
+    "Compare these numbers with %@. If they match on both iPhones, no one has swapped your keys.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vergleiche diese Zahlen mit %@. Stimmen sie auf beiden iPhones überein, hat niemand eure Schlüssel vertauscht."
+          }
+        }
+      }
+    },
+    "Connected to %lld devices nearby": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mit %lld Geräten in der Nähe verbunden"
+          }
+        }
+      }
+    },
+    "Connected to 1 device nearby": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mit 1 Gerät in der Nähe verbunden"
+          }
+        }
+      }
+    },
+    "Contact Info": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kontaktinfo"
+          }
+        }
+      }
+    },
+    "Contact: %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kontakt: %@"
+          }
+        }
+      }
+    },
+    "Contacts": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kontakte"
+          }
+        }
+      }
+    },
+    "Continue": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Weiter"
+          }
+        }
+      }
+    },
+    "Copy": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kopieren"
+          }
+        }
+      }
+    },
+    "Create": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erstellen"
+          }
+        }
+      }
+    },
+    "Create Backup": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Backup erstellen"
+          }
+        }
+      }
+    },
+    "Creator": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ersteller:in"
+          }
+        }
+      }
+    },
+    "Data": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Daten"
+          }
+        }
+      }
+    },
+    "Default Timer for New Chats": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Standard-Timer für neue Chats"
+          }
+        }
+      }
+    },
+    "Delete": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Löschen"
+          }
+        }
+      }
+    },
+    "Delete Carried Messages": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Getragene Nachrichten löschen"
+          }
+        }
+      }
+    },
+    "Delete Chat": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chat löschen"
+          }
+        }
+      }
+    },
+    "Delete Contact": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kontakt löschen"
+          }
+        }
+      }
+    },
+    "Delete Everything": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alles löschen"
+          }
+        }
+      }
+    },
+    "Delete Group": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gruppe löschen"
+          }
+        }
+      }
+    },
+    "Delete Identity and All Data": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Identität und alle Daten löschen"
+          }
+        }
+      }
+    },
+    "Delete Post": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Beitrag löschen"
+          }
+        }
+      }
+    },
+    "Delete all messages in this chat on this iPhone?": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alle Nachrichten dieses Chats auf diesem iPhone löschen?"
+          }
+        }
+      }
+    },
+    "Delete all messages this iPhone is carrying for others?": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alle Nachrichten löschen, die dieses iPhone für andere trägt?"
+          }
+        }
+      }
+    },
+    "Delete for Me": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Für mich löschen"
+          }
+        }
+      }
+    },
+    "Delete this chat?": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diesen Chat löschen?"
+          }
+        }
+      }
+    },
+    "Delete this contact and all messages on this iPhone?": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diesen Kontakt und alle Nachrichten auf diesem iPhone löschen?"
+          }
+        }
+      }
+    },
+    "Delete this post for everyone?": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diesen Beitrag für alle löschen?"
+          }
+        }
+      }
+    },
+    "Delete your identity, contacts, messages and posts from this iPhone? This can't be undone.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deine Identität, Kontakte, Nachrichten und Beiträge von diesem iPhone löschen? Das kann nicht rückgängig gemacht werden."
+          }
+        }
+      }
+    },
+    "Delivered": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zugestellt"
+          }
+        }
+      }
+    },
+    "Disappearing Messages": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selbstlöschende Nachrichten"
+          }
+        }
+      }
+    },
+    "Disappearing messages are deleted on both phones after the chosen time.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selbstlöschende Nachrichten werden nach der gewählten Zeit auf beiden Handys gelöscht."
+          }
+        }
+      }
+    },
+    "Disappearing messages turned off.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selbstlöschende Nachrichten ausgeschaltet."
+          }
+        }
+      }
+    },
+    "Discard Recording": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aufnahme verwerfen"
+          }
+        }
+      }
+    },
+    "Done": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fertig"
+          }
+        }
+      }
+    },
+    "Each message is encrypted on your iPhone for one recipient (X25519, ChaCha20-Poly1305). With a spoken key, it is sealed a second time with a key made from your phrase (Argon2id).": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jede Nachricht wird auf deinem iPhone für genau einen Empfänger verschlüsselt (X25519, ChaCha20-Poly1305). Mit gesprochenem Schlüssel wird sie ein zweites Mal versiegelt, mit einem Schlüssel aus eurem Satz (Argon2id)."
+          }
+        }
+      }
+    },
+    "Encrypted Backup": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verschlüsseltes Backup"
+          }
+        }
+      }
+    },
+    "Encryption": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verschlüsselung"
+          }
+        }
+      }
+    },
+    "End-to-end encrypted": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ende-zu-Ende-verschlüsselt"
+          }
+        }
+      }
+    },
+    "Enter the spoken key to read this message": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gib den gesprochenen Schlüssel ein, um diese Nachricht zu lesen"
+          }
+        }
+      }
+    },
+    "Every message includes a small proof of work and a size limit, which keeps spam out of the mesh.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jede Nachricht enthält einen kleinen Arbeitsnachweis und hat eine Größengrenze. Das hält Spam aus dem Netz fern."
+          }
+        }
+      }
+    },
+    "Fair to the network": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fair zum Netz"
+          }
+        }
+      }
+    },
+    "Feed": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Feed"
+          }
+        }
+      }
+    },
+    "Find devices nearby": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geräte in der Nähe finden"
+          }
+        }
+      }
+    },
+    "Friends can scan this with the iPhone camera to open Voce in the App Store. Voce is free.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Freunde scannen das mit der iPhone-Kamera und landen direkt bei Voce im App Store. Voce ist kostenlos."
+          }
+        }
+      }
+    },
+    "Get Started": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Los geht’s"
+          }
+        }
+      }
+    },
+    "Good": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gut"
+          }
+        }
+      }
+    },
+    "Good to know": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gut zu wissen"
+          }
+        }
+      }
+    },
+    "Group": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gruppe"
+          }
+        }
+      }
+    },
+    "Group Info": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gruppeninfo"
+          }
+        }
+      }
+    },
+    "Group Name": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gruppenname"
+          }
+        }
+      }
+    },
+    "Group messages are encrypted separately for every member.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gruppennachrichten werden für jedes Mitglied einzeln verschlüsselt."
+          }
+        }
+      }
+    },
+    "Group renamed to %@.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gruppe umbenannt in %@."
+          }
+        }
+      }
+    },
+    "Harassment or bullying": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Belästigung oder Mobbing"
+          }
+        }
+      }
+    },
+    "Hate speech": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hassrede"
+          }
+        }
+      }
+    },
+    "Help & Support": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hilfe & Support"
+          }
+        }
+      }
+    },
+    "Helped deliver": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Beim Zustellen geholfen"
+          }
+        }
+      }
+    },
+    "Helping each other": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sich gegenseitig helfen"
+          }
+        }
+      }
+    },
+    "Hide Offensive Words": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Beleidigende Wörter ausblenden"
+          }
+        }
+      }
+    },
+    "Hide Post": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Beitrag ausblenden"
+          }
+        }
+      }
+    },
+    "Hide phrase": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Satz ausblenden"
+          }
+        }
+      }
+    },
+    "How Voce Works": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "So funktioniert Voce"
+          }
+        }
+      }
+    },
+    "Include Photos and Voice Messages": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fotos und Sprachnachrichten einschließen"
+          }
+        }
+      }
+    },
+    "Include the reported text": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gemeldeten Text mitsenden"
+          }
+        }
+      }
+    },
+    "Invite Friends": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Freunde einladen"
+          }
+        }
+      }
+    },
+    "Invite Friends to Voce": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Freunde zu Voce einladen"
+          }
+        }
+      }
+    },
+    "Keep Voce open. When another iPhone with Voce comes close, messages are exchanged automatically.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lass Voce offen. Kommt ein anderes iPhone mit Voce in die Nähe, werden Nachrichten automatisch ausgetauscht."
+          }
+        }
+      }
+    },
+    "Keys match. %@ is verified.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schlüssel stimmen überein. %@ ist verifiziert."
+          }
+        }
+      }
+    },
+    "Leave Group": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gruppe verlassen"
+          }
+        }
+      }
+    },
+    "Leave this group?": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diese Gruppe verlassen?"
+          }
+        }
+      }
+    },
+    "Let your friend scan this code with Voce. You'll be connected the moment your phones are near each other.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lass deinen Freund diesen Code mit Voce scannen. Ihr seid verbunden, sobald eure Handys nah beieinander sind."
+          }
+        }
+      }
+    },
+    "Let's chat on Voce. It works without internet, no phone number needed.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lass uns über Voce chatten. Funktioniert ohne Internet und ohne Handynummer."
+          }
+        }
+      }
+    },
+    "Let's chat on Voce. It works without internet.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lass uns über Voce chatten. Funktioniert ohne Internet."
+          }
+        }
+      }
+    },
+    "Like": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gefällt mir"
+          }
+        }
+      }
+    },
+    "Liked": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gefällt dir"
+          }
+        }
+      }
+    },
+    "Lock with %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mit %@ sperren"
+          }
+        }
+      }
+    },
+    "Locked message. Enter your spoken key to read it.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gesperrte Nachricht. Gib euren gesprochenen Schlüssel ein, um sie zu lesen."
+          }
+        }
+      }
+    },
+    "Locked with spoken key": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mit gesprochenem Schlüssel gesperrt"
+          }
+        }
+      }
+    },
+    "Looking for devices nearby…": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suche Geräte in der Nähe …"
+          }
+        }
+      }
+    },
+    "Mark as Verified": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Als verifiziert markieren"
+          }
+        }
+      }
+    },
+    "Members": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mitglieder"
+          }
+        }
+      }
+    },
+    "Mesh": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mesh"
+          }
+        }
+      }
+    },
+    "Mesh Network": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mesh-Netz"
+          }
+        }
+      }
+    },
+    "Message": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nachricht"
+          }
+        }
+      }
+    },
+    "Message request": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chat-Anfrage"
+          }
+        }
+      }
+    },
+    "Messages are deleted from this iPhone only.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nachrichten werden nur auf diesem iPhone gelöscht."
+          }
+        }
+      }
+    },
+    "Messages are end-to-end encrypted and sealed again with your spoken key.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nachrichten sind Ende-zu-Ende-verschlüsselt und zusätzlich mit eurem gesprochenen Schlüssel versiegelt."
+          }
+        }
+      }
+    },
+    "Messages are end-to-end encrypted. Phones that carry them can't read them.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nachrichten sind Ende-zu-Ende-verschlüsselt. Handys, die sie weitertragen, können sie nicht lesen."
+          }
+        }
+      }
+    },
+    "Messages are passed along while Voce is open.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nachrichten werden weitergereicht, solange Voce geöffnet ist."
+          }
+        }
+      }
+    },
+    "Messages now disappear after 1 day.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nachrichten verschwinden jetzt nach 1 Tag."
+          }
+        }
+      }
+    },
+    "Messages now disappear after 1 hour.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nachrichten verschwinden jetzt nach 1 Stunde."
+          }
+        }
+      }
+    },
+    "Messages now disappear after 1 week.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nachrichten verschwinden jetzt nach 1 Woche."
+          }
+        }
+      }
+    },
+    "Messages that travel from phone to phone.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nachrichten, die von Handy zu Handy reisen."
+          }
+        }
+      }
+    },
+    "Mode": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modus"
+          }
+        }
+      }
+    },
+    "More": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mehr"
+          }
+        }
+      }
+    },
+    "Mute": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stummschalten"
+          }
+        }
+      }
+    },
+    "My Code": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mein Code"
+          }
+        }
+      }
+    },
+    "My Voce Code": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mein Voce-Code"
+          }
+        }
+      }
+    },
+    "Nearby": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In der Nähe"
+          }
+        }
+      }
+    },
+    "Nearby devices only see a random ID that changes every time you open Voce.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geräte in der Nähe sehen nur eine Zufalls-ID, die sich bei jedem Öffnen von Voce ändert."
+          }
+        }
+      }
+    },
+    "New Chat": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Neuer Chat"
+          }
+        }
+      }
+    },
+    "New Group": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Neue Gruppe"
+          }
+        }
+      }
+    },
+    "New Post": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Neuer Beitrag"
+          }
+        }
+      }
+    },
+    "New message": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Neue Nachricht"
+          }
+        }
+      }
+    },
+    "Nickname": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Spitzname"
+          }
+        }
+      }
+    },
+    "No Chats Yet": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Noch keine Chats"
+          }
+        }
+      }
+    },
+    "No blocked contacts.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine blockierten Kontakte."
+          }
+        }
+      }
+    },
+    "No internet needed": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kein Internet nötig"
+          }
+        }
+      }
+    },
+    "No messages yet": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Noch keine Nachrichten"
+          }
+        }
+      }
+    },
+    "No one nearby yet": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Noch niemand in der Nähe"
+          }
+        }
+      }
+    },
+    "No phone number, no account": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine Nummer, kein Konto"
+          }
+        }
+      }
+    },
+    "No sign-up and no servers. Your identity is a key that lives only on this iPhone.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine Anmeldung und keine Server. Deine Identität ist ein Schlüssel, der nur auf diesem iPhone liegt."
+          }
+        }
+      }
+    },
+    "Not Verified": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nicht verifiziert"
+          }
+        }
+      }
+    },
+    "Off": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aus"
+          }
+        }
+      }
+    },
+    "On": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ein"
+          }
+        }
+      }
+    },
+    "On its way": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unterwegs"
+          }
+        }
+      }
+    },
+    "On · Confirmed": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ein · Bestätigt"
+          }
+        }
+      }
+    },
+    "Only While Charging": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nur beim Laden"
+          }
+        }
+      }
+    },
+    "Only accept people you know. They won't see that you've read their messages until you accept.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nimm nur Personen an, die du kennst. Bis du annimmst, sehen sie nicht, dass du ihre Nachrichten gelesen hast."
+          }
+        }
+      }
+    },
+    "Only the people you choose can decrypt this post. It reaches them when your phones meet, directly or through others.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nur die Personen, die du auswählst, können diesen Beitrag entschlüsseln. Er erreicht sie, wenn sich eure Handys treffen, direkt oder über andere."
+          }
+        }
+      }
+    },
+    "Only visible to your contacts": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nur für deine Kontakte sichtbar"
+          }
+        }
+      }
+    },
+    "Open Chat": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chat öffnen"
+          }
+        }
+      }
+    },
+    "Open Settings": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Einstellungen öffnen"
+          }
+        }
+      }
+    },
+    "Passcode": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Code"
+          }
+        }
+      }
+    },
+    "Password": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Passwort"
+          }
+        }
+      }
+    },
+    "Pause": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pause"
+          }
+        }
+      }
+    },
+    "Phones that pass your messages along can't read them. Not even we can.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Handys, die deine Nachrichten weiterreichen, können sie nicht lesen. Auch wir nicht."
+          }
+        }
+      }
+    },
+    "Photo": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Foto"
+          }
+        }
+      }
+    },
+    "Photo unavailable": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Foto nicht verfügbar"
+          }
+        }
+      }
+    },
+    "Pick a .voce file you exported from Settings → Encrypted Backup.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wähle eine .voce-Datei, die du unter Einstellungen → Verschlüsseltes Backup exportiert hast."
+          }
+        }
+      }
+    },
+    "Pin": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anheften"
+          }
+        }
+      }
+    },
+    "Play": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abspielen"
+          }
+        }
+      }
+    },
+    "Point the camera at your friend's Voce code.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Richte die Kamera auf den Voce-Code deines Freundes."
+          }
+        }
+      }
+    },
+    "Post": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Posten"
+          }
+        }
+      }
+    },
+    "Privacy": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Datenschutz"
+          }
+        }
+      }
+    },
+    "Privacy Policy": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Datenschutzerklärung"
+          }
+        }
+      }
+    },
+    "QR code": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "QR-Code"
+          }
+        }
+      }
+    },
+    "Rate Voce": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voce bewerten"
+          }
+        }
+      }
+    },
+    "React": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reagieren"
+          }
+        }
+      }
+    },
+    "Reactions: %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reaktionen: %@"
+          }
+        }
+      }
+    },
+    "Read": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gelesen"
+          }
+        }
+      }
+    },
+    "Read Receipts": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lesebestätigungen"
+          }
+        }
+      }
+    },
+    "Reason": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Grund"
+          }
+        }
+      }
+    },
+    "Record Voice Message": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sprachnachricht aufnehmen"
+          }
+        }
+      }
+    },
+    "Remove": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entfernen"
+          }
+        }
+      }
+    },
+    "Remove Photo": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Foto entfernen"
+          }
+        }
+      }
+    },
+    "Repeat Password": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Passwort wiederholen"
+          }
+        }
+      }
+    },
+    "Reply": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Antworten"
+          }
+        }
+      }
+    },
+    "Reply Privately": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Privat antworten"
+          }
+        }
+      }
+    },
+    "Replying to %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Antwort an %@"
+          }
+        }
+      }
+    },
+    "Report": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Melden"
+          }
+        }
+      }
+    },
+    "Report %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ melden"
+          }
+        }
+      }
+    },
+    "Restore": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wiederherstellen"
+          }
+        }
+      }
+    },
+    "Restore from Backup": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aus Backup wiederherstellen"
+          }
+        }
+      }
+    },
+    "Safety": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sicherheit"
+          }
+        }
+      }
+    },
+    "Safety Number": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sicherheitsnummer"
+          }
+        }
+      }
+    },
+    "Safety number %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sicherheitsnummer %@"
+          }
+        }
+      }
+    },
+    "Save": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sichern"
+          }
+        }
+      }
+    },
+    "Save Backup File": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Backup-Datei sichern"
+          }
+        }
+      }
+    },
+    "Say it in person or on a phone call. Never send it as a message. You both enter the same phrase on your own iPhone. Capital letters and extra spaces don't matter.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sagt ihn euch persönlich oder am Telefon. Schickt ihn nie als Nachricht. Ihr gebt beide denselben Satz auf eurem eigenen iPhone ein. Groß- und Kleinschreibung und zusätzliche Leerzeichen spielen keine Rolle."
+          }
+        }
+      }
+    },
+    "Scan": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scannen"
+          }
+        }
+      }
+    },
+    "Scan Their Code": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Code scannen"
+          }
+        }
+      }
+    },
+    "Scan each other's Voce code. Your identity is a cryptographic key created on your iPhone. No phone number, no email, no account.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scannt gegenseitig eure Voce-Codes. Deine Identität ist ein kryptografischer Schlüssel, der auf deinem iPhone erzeugt wird. Keine Nummer, keine E-Mail, kein Konto."
+          }
+        }
+      }
+    },
+    "Scan to get Voce": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scannen und Voce laden"
+          }
+        }
+      }
+    },
+    "Search": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suchen"
+          }
+        }
+      }
+    },
+    "Send": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Senden"
+          }
+        }
+      }
+    },
+    "Send Photo": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Foto senden"
+          }
+        }
+      }
+    },
+    "Send Voice Message": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sprachnachricht senden"
+          }
+        }
+      }
+    },
+    "Sensitive Content Warnings are on: photos that may contain nudity are blurred.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Warnungen vor sensiblen Inhalten sind an: Fotos, die Nacktheit enthalten könnten, werden unscharf angezeigt."
+          }
+        }
+      }
+    },
+    "Settings": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Einstellungen"
+          }
+        }
+      }
+    },
+    "Sexual or explicit content": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sexuelle oder explizite Inhalte"
+          }
+        }
+      }
+    },
+    "Share Link": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Link teilen"
+          }
+        }
+      }
+    },
+    "Share My Link": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meinen Link teilen"
+          }
+        }
+      }
+    },
+    "Share Voce": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voce teilen"
+          }
+        }
+      }
+    },
+    "Share With": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Teilen mit"
+          }
+        }
+      }
+    },
+    "Share moments with your contacts only. Posts travel like messages and are encrypted for each friend.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Teile Momente nur mit deinen Kontakten. Beiträge reisen wie Nachrichten und sind für jeden Freund einzeln verschlüsselt."
+          }
+        }
+      }
+    },
+    "Shared with %lld people": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mit %lld Personen geteilt"
+          }
+        }
+      }
+    },
+    "Show": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anzeigen"
+          }
+        }
+      }
+    },
+    "Show Previews in Notifications": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vorschau in Mitteilungen"
+          }
+        }
+      }
+    },
+    "Show phrase": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Satz anzeigen"
+          }
+        }
+      }
+    },
+    "Shows chat info": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zeigt Chat-Info"
+          }
+        }
+      }
+    },
+    "Something else": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Etwas anderes"
+          }
+        }
+      }
+    },
+    "Source Code": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quellcode"
+          }
+        }
+      }
+    },
+    "Spam or scam": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Spam oder Betrug"
+          }
+        }
+      }
+    },
+    "Spoken Key": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gesprochener Schlüssel"
+          }
+        }
+      }
+    },
+    "Spoken key": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gesprochener Schlüssel"
+          }
+        }
+      }
+    },
+    "Spoken key turned off.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gesprochener Schlüssel ausgeschaltet."
+          }
+        }
+      }
+    },
+    "Spoken key turned on. New messages are encrypted twice.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gesprochener Schlüssel eingeschaltet. Neue Nachrichten werden doppelt verschlüsselt."
+          }
+        }
+      }
+    },
+    "Spoken keys": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gesprochene Schlüssel"
+          }
+        }
+      }
+    },
+    "Spoken phrase": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gesprochener Satz"
+          }
+        }
+      }
+    },
+    "Storage Limit": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Speichergrenze"
+          }
+        }
+      }
+    },
+    "Storage used": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Belegter Speicher"
+          }
+        }
+      }
+    },
+    "Strength: %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stärke: %@"
+          }
+        }
+      }
+    },
+    "Strong": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stark"
+          }
+        }
+      }
+    },
+    "Suggest a Phrase": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Satz vorschlagen"
+          }
+        }
+      }
+    },
+    "Thanks for reporting": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Danke für deine Meldung"
+          }
+        }
+      }
+    },
+    "The password is wrong or the file is damaged.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das Passwort ist falsch oder die Datei ist beschädigt."
+          }
+        }
+      }
+    },
+    "This code belongs to someone else.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dieser Code gehört jemand anderem."
+          }
+        }
+      }
+    },
+    "This file is not a Voce backup.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diese Datei ist kein Voce-Backup."
+          }
+        }
+      }
+    },
+    "This is your own code.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das ist dein eigener Code."
+          }
+        }
+      }
+    },
+    "This may be sensitive": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Möglicherweise sensibel"
+          }
+        }
+      }
+    },
+    "Too short": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zu kurz"
+          }
+        }
+      }
+    },
+    "Turn Off Spoken Key": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gesprochenen Schlüssel ausschalten"
+          }
+        }
+      }
+    },
+    "Turn off the spoken key? New messages will use one layer of encryption.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gesprochenen Schlüssel ausschalten? Neue Nachrichten werden dann einfach verschlüsselt."
+          }
+        }
+      }
+    },
+    "Turn on Sensitive Content Warning in the iOS Settings app under Privacy & Security to blur photos that may contain nudity.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schalte in der Einstellungen-App unter „Datenschutz & Sicherheit“ die Warnung vor sensiblen Inhalten ein, damit Fotos mit möglicher Nacktheit unscharf angezeigt werden."
+          }
+        }
+      }
+    },
+    "Unblock": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Freigeben"
+          }
+        }
+      }
+    },
+    "Unknown": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unbekannt"
+          }
+        }
+      }
+    },
+    "Unlock with %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mit %@ entsperren"
+          }
+        }
+      }
+    },
+    "Unlock your chats": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entsperre deine Chats"
+          }
+        }
+      }
+    },
+    "Unmute": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ton an"
+          }
+        }
+      }
+    },
+    "Unpin": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Loslösen"
+          }
+        }
+      }
+    },
+    "Verified": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verifiziert"
+          }
+        }
+      }
+    },
+    "Version": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Version"
+          }
+        }
+      }
+    },
+    "Violence or threats": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gewalt oder Drohungen"
+          }
+        }
+      }
+    },
+    "Voce User": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voce-Nutzer"
+          }
+        }
+      }
+    },
+    "Voce connects to iPhones nearby over Bluetooth and Wi‑Fi. If your friend isn't in range, other Voce users carry the sealed message until it reaches them, like a relay race.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voce verbindet sich über Bluetooth und WLAN mit iPhones in der Nähe. Ist dein Freund nicht in Reichweite, tragen andere Voce-Nutzer die versiegelte Nachricht weiter, bis sie ankommt, wie bei einem Staffellauf."
+          }
+        }
+      }
+    },
+    "Voce connects to other iPhones running Voce over Bluetooth and Wi‑Fi, without internet. iOS will ask for permission to find devices on your local network.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voce verbindet sich über Bluetooth und WLAN mit anderen iPhones, auf denen Voce läuft, ganz ohne Internet. iOS fragt dich gleich, ob Voce Geräte im lokalen Netzwerk finden darf."
+          }
+        }
+      }
+    },
+    "Voce exchanges messages while the app is open on at least one of the phones. iOS pauses apps in the background, so leave Voce open when you're waiting for a message. Voce does not use the internet or any server.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voce tauscht Nachrichten aus, solange die App auf mindestens einem der Handys geöffnet ist. iOS pausiert Apps im Hintergrund, also lass Voce offen, wenn du auf eine Nachricht wartest. Voce nutzt weder das Internet noch einen Server."
+          }
+        }
+      }
+    },
+    "Voce has no servers, so we can't see your chats. Your report is sent by email to the Voce team, and the content is removed from this iPhone. If someone is in danger, contact local emergency services.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voce hat keine Server, daher sehen wir deine Chats nicht. Deine Meldung geht per E-Mail an das Voce-Team, und der Inhalt wird von diesem iPhone entfernt. Ist jemand in Gefahr, wende dich an den Notruf."
+          }
+        }
+      }
+    },
+    "Voce is locked": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voce ist gesperrt"
+          }
+        }
+      }
+    },
+    "Voce works because phones help each other. Carried messages are encrypted. Your iPhone can't read them.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voce funktioniert, weil Handys sich gegenseitig helfen. Getragene Nachrichten sind verschlüsselt. Dein iPhone kann sie nicht lesen."
+          }
+        }
+      }
+    },
+    "Voice message": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sprachnachricht"
+          }
+        }
+      }
+    },
+    "Waiting for a device nearby": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wartet auf ein Gerät in der Nähe"
+          }
+        }
+      }
+    },
+    "Waiting to be delivered": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Warten auf Zustellung"
+          }
+        }
+      }
+    },
+    "Wants to chat with you on Voce.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Möchte mit dir auf Voce chatten."
+          }
+        }
+      }
+    },
+    "Weak": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schwach"
+          }
+        }
+      }
+    },
+    "Welcome to Voce": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Willkommen bei Voce"
+          }
+        }
+      }
+    },
+    "What should friends call you?": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wie sollen Freunde dich nennen?"
+          }
+        }
+      }
+    },
+    "What's happening?": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Was gibt’s Neues?"
+          }
+        }
+      }
+    },
+    "When the message arrives, your friend's iPhone sends a receipt and every carrier deletes its copy. Undelivered messages expire after 14 days.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kommt die Nachricht an, sendet das iPhone deines Freundes eine Bestätigung und alle Weiterleiter löschen ihre Kopie. Nicht zugestellte Nachrichten verfallen nach 14 Tagen."
+          }
+        }
+      }
+    },
+    "Why are you reporting this?": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Warum meldest du das?"
+          }
+        }
+      }
+    },
+    "Words on this list are hidden in messages and posts on this iPhone.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wörter auf dieser Liste werden in Nachrichten und Beiträgen auf diesem iPhone ausgeblendet."
+          }
+        }
+      }
+    },
+    "Yesterday": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gestern"
+          }
+        }
+      }
+    },
+    "You": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Du"
+          }
+        }
+      }
+    },
+    "You created the group.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Du hast die Gruppe erstellt."
+          }
+        }
+      }
+    },
+    "You left the group.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Du hast die Gruppe verlassen."
+          }
+        }
+      }
+    },
+    "You opened a link. Compare safety numbers when you meet to verify this contact.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Du hast einen Link geöffnet. Vergleicht beim nächsten Treffen eure Sicherheitsnummern, um den Kontakt zu verifizieren."
+          }
+        }
+      }
+    },
+    "You scanned this code in person, so the contact is marked as verified.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Du hast diesen Code persönlich gescannt, daher wird der Kontakt als verifiziert markiert."
+          }
+        }
+      }
+    },
+    "You were removed from the group.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Du wurdest aus der Gruppe entfernt."
+          }
+        }
+      }
+    },
+    "You're no longer in this group.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Du bist nicht mehr in dieser Gruppe."
+          }
+        }
+      }
+    },
+    "Your Private Feed": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dein privater Feed"
+          }
+        }
+      }
+    },
+    "Your chats stay private until you unlock.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deine Chats bleiben privat, bis du entsperrst."
+          }
+        }
+      }
+    },
+    "Your iPhone carries sealed messages for others while Voce is open. You can turn this off.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dein iPhone trägt versiegelte Nachrichten für andere, solange Voce offen ist. Du kannst das ausschalten."
+          }
+        }
+      }
+    },
+    "Your iPhone carries sealed messages for others. It can't read them, and they are deleted once delivered or after 14 days.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dein iPhone trägt versiegelte Nachrichten für andere. Es kann sie nicht lesen, und sie werden nach der Zustellung oder nach 14 Tagen gelöscht."
+          }
+        }
+      }
+    },
+    "Your identity and messages exist only on this iPhone. Make an encrypted backup if you want to move to a new iPhone.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deine Identität und deine Nachrichten gibt es nur auf diesem iPhone. Erstelle ein verschlüsseltes Backup, wenn du auf ein neues iPhone wechseln willst."
+          }
+        }
+      }
+    },
+    "Your name": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dein Name"
+          }
+        }
+      }
+    },
+    "Your name is only shared with people you add. You can change it later.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dein Name wird nur mit Personen geteilt, die du hinzufügst. Du kannst ihn später ändern."
+          }
+        }
+      }
+    },
+    "Your phrase never leaves this iPhone. Voce stores only the derived key, in the Keychain.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dein Satz verlässt nie dieses iPhone. Voce speichert nur den daraus abgeleiteten Schlüssel, im Schlüsselbund."
+          }
+        }
+      }
+    },
+    "🎙 Voice message": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "🎙 Sprachnachricht"
+          }
+        }
+      }
+    },
+    "📷 Photo": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "📷 Foto"
+          }
+        }
+      }
+    },
+    "🔒 Locked with spoken key": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "🔒 Mit gesprochenem Schlüssel gesperrt"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}
