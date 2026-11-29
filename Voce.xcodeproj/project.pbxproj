@@ -427,7 +427,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.vocemesh.messenger;
+				PRODUCT_BUNDLE_IDENTIFIER = com.connexa.voce;
 				PRODUCT_NAME = Voce;
 				SDKROOT = iphoneos;
 				SUPPORTS_MACCATALYST = NO;
@@ -447,7 +447,7 @@
 					"@executable_path/Frameworks",
 					"@loader_path/Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.vocemesh.messenger.tests;
+				PRODUCT_BUNDLE_IDENTIFIER = com.connexa.voce.tests;
 				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Voce.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Voce";
@@ -529,7 +529,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.vocemesh.messenger;
+				PRODUCT_BUNDLE_IDENTIFIER = com.connexa.voce;
 				PRODUCT_NAME = Voce;
 				SDKROOT = iphoneos;
 				SUPPORTS_MACCATALYST = NO;
@@ -617,7 +617,7 @@
 					"@executable_path/Frameworks",
 					"@loader_path/Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.vocemesh.messenger.tests;
+				PRODUCT_BUNDLE_IDENTIFIER = com.connexa.voce.tests;
 				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Voce.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Voce";

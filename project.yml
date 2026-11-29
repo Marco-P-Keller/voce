@@ -1,6 +1,6 @@
 name: Voce
 options:
-  bundleIdPrefix: com.vocemesh
+  bundleIdPrefix: com.connexa
   deploymentTarget:
     iOS: "17.0"
   developmentLanguage: en
@@ -24,7 +24,7 @@ targets:
     settings:
       base:
         PRODUCT_NAME: Voce
-        PRODUCT_BUNDLE_IDENTIFIER: com.vocemesh.messenger
+        PRODUCT_BUNDLE_IDENTIFIER: com.connexa.voce
         INFOPLIST_FILE: Voce/Resources/Info.plist
         CODE_SIGN_ENTITLEMENTS: Voce/Resources/Voce.entitlements
         CODE_SIGN_STYLE: Automatic
@@ -44,7 +44,7 @@ targets:
       - target: Voce
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: com.vocemesh.messenger.tests
+        PRODUCT_BUNDLE_IDENTIFIER: com.connexa.voce.tests
         GENERATE_INFOPLIST_FILE: YES
         TEST_HOST: "$(BUILT_PRODUCTS_DIR)/Voce.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Voce"
         BUNDLE_LOADER: "$(TEST_HOST)"

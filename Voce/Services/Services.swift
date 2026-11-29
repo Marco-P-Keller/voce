@@ -252,7 +252,7 @@ enum Backup {
 // MARK: - Links
 
 enum Links {
-    static let appStoreID = "0000000000"
+    static let appStoreID = "6840432164"
     static let supportEmail = "marco.p.keller@gmail.com"
     static let website = URL(string: "https://marco-p-keller.github.io/voce/")!
     static let privacy = URL(string: "https://marco-p-keller.github.io/voce/privacy.html")!

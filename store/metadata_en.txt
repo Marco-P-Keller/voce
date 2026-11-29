@@ -1,0 +1,47 @@
+PROMOTIONAL TEXT:
+Festival, flight or backcountry: Voce keeps your group talking with no signal. Messages hop from iPhone to iPhone, end-to-end encrypted. No account, no number.
+
+KEYWORDS:
+bluetooth,wifi,nearby,encrypted,secure,p2p,festival,hiking,camping,plane,cruise,emergency,walkie
+
+DESCRIPTION:
+Voce is a private messenger that works without internet, without servers and without a phone number. Your messages travel from iPhone to iPhone over Bluetooth and Wi‑Fi.
+
+No bars at the festival. Wi‑Fi off on the plane. No coverage on the trail. Network down after a storm. Voce keeps working, because it doesn't need the network at all.
+
+HOW IT WORKS
+• Add friends by scanning their Voce code. No sign-up, no email, no number.
+• Write a message. Voce encrypts it on your iPhone for that one person.
+• If your friend is nearby, it arrives directly. If not, other Voce users carry the sealed message until it reaches them, like a relay race.
+• Carriers can't read it and can't see who wrote it or who it's for. Once it's delivered, every copy is deleted.
+
+SPOKEN KEYS
+Agree on a secret phrase out loud, in person or on a call. Voce turns it into a second layer of encryption for your chat. The phrase never travels over any network.
+
+EVERYTHING YOU EXPECT FROM A MESSENGER
+• Chats and groups with text, photos and voice messages
+• Reactions, replies and read receipts (optional)
+• Disappearing messages: 1 hour, 1 day or 1 week
+• A private feed: share moments only with the contacts or group you choose
+• Safety numbers to verify your contacts
+• Face ID lock and a privacy cover in the app switcher
+
+PRIVATE BY DESIGN
+• No servers: there is nothing to hack, sell or hand over
+• No account and no phone number
+• No ads, no tracking, no analytics. Voce collects no data.
+• End-to-end encryption with Apple CryptoKit (X25519, ChaCha20-Poly1305), spoken keys with Argon2id
+• Nearby devices only see a random ID that changes every time you open Voce
+• Encrypted backup with your own password, and one tap to delete everything
+
+SAFE TO USE
+Only people you add can write to you. Block and report anyone in two taps, hide offensive words, and blur sensitive photos with Apple's Sensitive Content Warning.
+
+FAIR TO EVERYONE
+Every message includes a small proof of work and a size limit, which keeps spam out of the mesh. You decide whether your iPhone carries messages for others, and you can limit it to when it's charging.
+
+GOOD TO KNOW
+Messages are exchanged while Voce is open on the phones that pass them on. iOS pauses apps in the background, so keep Voce open when you're waiting for a message. Voce is free.
+
+Privacy policy: https://marco-p-keller.github.io/voce/privacy.html
+Support: https://marco-p-keller.github.io/voce/support.html

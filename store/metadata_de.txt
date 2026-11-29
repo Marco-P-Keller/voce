@@ -1,0 +1,47 @@
+PROMOTIONAL TEXT:
+Festival, Flug oder Bergtour: Mit Voce bleibt deine Gruppe ohne Netz in Kontakt. Nachrichten springen von iPhone zu iPhone, Ende-zu-Ende-verschlüsselt. Ohne Konto.
+
+KEYWORDS:
+bluetooth,wlan,funkloch,verschlüsselt,sicher,festival,wandern,camping,flugzeug,notfall,gruppe
+
+DESCRIPTION:
+Voce ist ein privater Messenger, der ohne Internet, ohne Server und ohne Handynummer funktioniert. Deine Nachrichten reisen über Bluetooth und WLAN von iPhone zu iPhone.
+
+Kein Empfang auf dem Festival. Kein WLAN im Flugzeug. Funkloch in den Bergen. Netzausfall nach dem Unwetter. Voce funktioniert trotzdem, weil es das Netz gar nicht braucht.
+
+SO FUNKTIONIERT ES
+• Füge Freunde hinzu, indem du ihren Voce-Code scannst. Keine Anmeldung, keine E-Mail, keine Nummer.
+• Schreib eine Nachricht. Voce verschlüsselt sie auf deinem iPhone für genau diese eine Person.
+• Ist dein Freund in der Nähe, kommt sie direkt an. Wenn nicht, tragen andere Voce-Nutzer die versiegelte Nachricht weiter, bis sie ankommt, wie bei einem Staffellauf.
+• Die Weiterleiter können sie nicht lesen und sehen nicht, wer sie geschrieben hat oder für wen sie ist. Nach der Zustellung wird jede Kopie gelöscht.
+
+GESPROCHENE SCHLÜSSEL
+Vereinbart einen geheimen Satz mündlich, persönlich oder am Telefon. Voce macht daraus eine zweite Verschlüsselung für euren Chat. Der Satz geht nie über ein Netzwerk.
+
+ALLES, WAS DU VON EINEM MESSENGER ERWARTEST
+• Chats und Gruppen mit Text, Fotos und Sprachnachrichten
+• Reaktionen, Antworten und Lesebestätigungen (optional)
+• Selbstlöschende Nachrichten: 1 Stunde, 1 Tag oder 1 Woche
+• Ein privater Feed: Teile Momente nur mit den Kontakten oder der Gruppe, die du wählst
+• Sicherheitsnummern, um deine Kontakte zu verifizieren
+• Face-ID-Sperre und Sichtschutz im App-Umschalter
+
+PRIVAT VON GRUND AUF
+• Keine Server: Es gibt nichts zu hacken, zu verkaufen oder herauszugeben
+• Kein Konto und keine Handynummer
+• Keine Werbung, kein Tracking, keine Analyse. Voce erhebt keine Daten.
+• Ende-zu-Ende-Verschlüsselung mit Apple CryptoKit (X25519, ChaCha20-Poly1305), gesprochene Schlüssel mit Argon2id
+• Geräte in der Nähe sehen nur eine Zufalls-ID, die sich bei jedem Öffnen von Voce ändert
+• Verschlüsseltes Backup mit eigenem Passwort und alles mit einem Tipp löschen
+
+SICHER IM UMGANG
+Nur Personen, die du hinzufügst, können dir schreiben. Blockiere und melde mit zwei Tipps, blende beleidigende Wörter aus und lass sensible Fotos mit Apples Warnung vor sensiblen Inhalten unscharf anzeigen.
+
+FAIR ZU ALLEN
+Jede Nachricht enthält einen kleinen Arbeitsnachweis und hat eine Größengrenze. Das hält Spam aus dem Netz. Du entscheidest, ob dein iPhone Nachrichten für andere trägt, und kannst das aufs Laden beschränken.
+
+GUT ZU WISSEN
+Nachrichten werden ausgetauscht, solange Voce auf den beteiligten Handys geöffnet ist. iOS pausiert Apps im Hintergrund, also lass Voce offen, wenn du auf eine Nachricht wartest. Voce ist kostenlos.
+
+Datenschutz: https://marco-p-keller.github.io/voce/privacy.html
+Support: https://marco-p-keller.github.io/voce/support.html
